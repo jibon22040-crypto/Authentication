@@ -1,0 +1,190 @@
+{% extends 'base.html' %}
+{% block body %}
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #0f2027;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 25px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: #00e6e6;
+            left: 0;
+            bottom: -5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: calc(100vh - 90px);
+            padding: 0 60px;
+        }
+
+        .hero-content {
+            max-width: 600px;
+            animation: fadeUp 1s ease;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content h2 {
+            font-size: 46px;
+            margin-bottom: 15px;
+        }
+
+        .hero-content h2 span {
+            color: #00e6e6;
+        }
+
+        .hero-content p {
+            font-size: 16px;
+            line-height: 1.7;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .buttons a {
+            display: inline-block;
+            padding: 12px 28px;
+            margin-right: 15px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: #00e6e6;
+            color: #0f2027;
+        }
+
+        .btn-primary:hover {
+            box-shadow: 0 0 20px #00e6e6;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 2px solid #00e6e6;
+            color: #00e6e6;
+        }
+
+        .btn-outline:hover {
+            background: #00e6e6;
+            color: #0f2027;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 20px 30px;
+            }
+
+            .hero {
+                padding: 0 30px;
+                text-align: center;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .hero-content h2 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- <header>
+    <h1>MyPortfolio</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </nav>
+</header> -->
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Hi, I'm <span>Your Name</span></h2>
+        <p>
+            A passionate Web Developer focused on creating clean, modern,
+            and user-friendly digital experiences.
+        </p>
+        <div class="buttons">
+            <a href="#" class="btn-primary">View Projects</a>
+            <a href="#" class="btn-outline">Contact Me</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Your Name | All Rights Reserved
+</footer>
+
+</body>
+</html>
+
+{% endblock body %}
